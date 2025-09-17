@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,user-scalable=0" />
+    <script type="text/javascript">
+        document.addEventListener("DOMContentLoaded", function() {
+        window.onload = function (){
+            document.querySelector(".menumobile").addEventListener("click", function(){
+                if(document.querySelector(".menu nav ul").style.display == 'flex') {
+                    document.querySelector(".menu nav ul").style.display = 'none';
+                } else {
+                    document.querySelector(".menu nav ul").style.display = 'flex';
+                }
+            });
+        };    
+    });
+        </script>
+    <title>projeto flexbox</title>
+    <link rel="stylesheet" type="text/css" href="flexbox.css" />
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="">
+                    <img src="logo.png" alt="Logo do site">
+                </a>
+            </div>
+            <div class="menu">
+                <nav>
+                    <div class="menumobile">
+                        <div class="mn_line"></div>
+                        <div class="mn_line"></div>
+                        <div class="mn_line"></div>
+                    </div>
+                    <ul>
+                        <li class="active"><a href="">HOME</a></li>
+                        <li><a href="">HOME</a></li>
+                        <li><a href="">HOME</a></li>
+                        <li><a href="">HOME</a></li>
+                        <li><a href="">HOME</a></li>
+                        <li><a href="">HOME</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <section id="banner">
+        <div class="container colunm">
+            <div class="banner-headline">
+                <h1>Top notche experience</h1>
+                <h2>Medicine is a responsive template perfect for all screen sizes</h2>
+            </div>
+            <div class="banner_options">
+
+                <div class="banner1">
+                    <div class="banner_title">Emergency case</div>
+                    <div class="banner_description">Texto qualquer ben merda</div>
+                    <a href="">Read more</a>
+                </div>
+
+                <div class="banner2">
+                    <div class="banner_title">doctors time table</div>
+                    <div class="banner_description">Texto qualquer ben merda</div>
+                    <a href="">Read more</a>
+                </div>
+
+                <div class="banner3">
+                    <div class="banner_title">Opening hours</div>
+                    <div class="banner_description_time">
+                        <div><p>Monday-Friday</p></div>
+                        <div class="time1"><p>8.00-17.00</p></div>
+                    </div>
+                    <div class="banner_description_time">
+                        <div><p>Saturday</p></div>
+                       <div class="time 2"><p>9.30-17.30</p></div>
+                    </div>
+                    <div class="banner_description_time">
+                       <div> <p>Sunday</p></div>
+                       <div class="time 3"> <p>9.30-15.00</p></div>
+                    </div>
+                </div>
+
+    </section>
+
+    <section id="geral">
+        <div class="containercv">
+            <section>
+                <a href="">
+                    <div class="widget">
+                        <div class="widget_title">
+                            <div class="widget_title_text"><strong>Lastest News</strong></div>
+                            <div class="widget_title_baar"></div>
+                        </div>
+                    </div>
+                    <div class="widget_body flex">
+                        <article>
+                            <a href="">
+                                <div class="news_data">
+                                    <div class="news_posted_at">11 seten 11</div>
+                                    <div class="news_coments">2</div>
+                                </div>
+                                <div class="news_thumb"><img src="dr.jpg" alt=""></div>
+                                <div class="news_title">
+                                    <strong> Lorem, ipsum dolor sit amet consectetur adipisicing elit. </strong>
+                                </div>
+                                <div class="news_resume">
+                                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.Lorem ipsum, Volup
+                                        tate accusantium eos natus, doloribus dolores quidem, ex vel vitae excepturi ma
+                                        xime voluptas quibusdam aperiam totam non. Nobis aliquid rem sint distinctio.
+                                        Amet molestia
+                                        e incidunt atque quam facere, nihil facilis! Quis
+                                        animi expedita is
+                                        te ut ad repellendus repellat maxime!Lore
+                                </div>
+                            </a>
+                        </article>
+                        <article>
+                            <a href="">
+                                <div class="news_data">
+                                    <div class="news_posted_at">11 seten 11</div>
+                                    <div class="news_coments">2</div>
+                                </div>
+                                <div class="news_thumb"><img src="dr.jpg" alt=""></div>
+                                <div class="news_title">
+                                    <strong> Lorem, ipsum dolor sit amet consectetur adipisicing elit. </strong>
+                                </div>
+                                <div class="news_resume">
+                                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.Lorem ipsum, Volup
+                                        tate accusantium eos natus, doloribus dolores quidem, ex vel vitae excepturi ma
+                                        xime voluptas quibusdam aperiam totam non. Nobis aliquid rem sint distinctio.
+                                        Amet
+                                        molestia
+                                        e incidunt atque quam facere, nihil facilis! Quis
+                                        animi expedita is
+                                        te ut ad repellendus repellat maxime!Lore
+                                </div>
+                            </a>
+                        </article>
+                        <article>
+                            <a href="">
+                                <div class="news_data">
+                                    <div class="news_posted_at">11 seten 11</div>
+                                    <div class="news_coments">2</div>
+                                </div>
+                                <div class="news_thumb"><img src="dr.jpg" alt=""></div>
+                                <div class="news_title">
+                                    <strong> Lorem, ipsum dolor sit amet consectetur adipisicing elit. </strong>
+                                </div>
+                                <div class="news_resume">
+                                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.Lorem ipsum, Volup
+                                        tate accusantium eos natus, doloribus dolores quidem, ex vel vitae excepturi ma
+                                        xime voluptas quibusdam aperiam totam non. Nobis aliquid rem sint distinctio.
+                                        Amet
+                                        molestia
+                                        e incidunt atque quam facere, nihil facilis! Quis
+                                        animi expedita is
+                                        te ut ad repellendus repellat maxime!Lore
+                                </div>
+                            </a>
+                        </article>
+                        <article>
+                            <a href="">
+                                <div class="news_data">
+                                    <div class="news_posted_at">11 seten 11</div>
+                                    <div class="news_coments">2</div>
+                                </div>
+                                <div class="news_thumb"><img src="dr.jpg" alt=""></div>
+                                <div class="news_title">
+                                    <strong> Lorem, ipsum dolor sit amet consectetur adipisicing elit. </strong>
+                                </div>
+                                <div class="news_resume">
+                                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.Lorem ipsum, Volup
+                                        tate accusantium eos natus, doloribus dolores quidem, ex vel vitae excepturi ma
+                                        xime voluptas quibusdam aperiam totam non. Nobis aliquid rem sint distinctio.
+                                        Amet
+                                        molestia
+                                        e incidunt atque quam facere, nihil facilis! Quis
+                                        animi expedita is
+                                        te ut ad repellendus repellat maxime!Lore
+                                </div>
+                            </a>
+                        </article>
+                    </div>
+            </section>
+
+            <aside>
+                <div class="widget">
+                    <div class="widget_title">
+                        <div class="widget_title_text"><strong>Departaments</strong></div>
+                        <div class="widget_title_baar"></div>
+                    </div>
+                    <div class="widget_body_quadrado">
+                        <div class="quadrado"></div>
+                        <div class="quadrado"></div>
+                        <div class="quadrado"></div>
+                        <div class="quadrado"></div>
+                        <div class="quadrado"></div>
+                        <div class="quadrado"></div>
+                    </div>
+                </div>
+                <div class="widget">
+                    <div class="widget_title">
+                        <div class="widget_title_text"><strong>Make an appoitment</strong></div>
+                        <div class="widget_title_baar"></div>
+                    </div>
+                    <div class="widget_body_escrivana">
+                        <div class="widget_body_text">
+                            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Blanditiis fugit fuga!</p>
+                        </div>
+                        <br>
+                        <div class="widget_body_baar"></div>
+                        <div class="widget_body_coisa">📱by phone <strong>51 7684 94777</strong></div>
+                        <div class="widget_body_baar"></div>
+                        <div class="widget_body_coisa">📧by email <a href="" id="cebola">caralho@gmail.com</a></div>
+                        <div class="widget_body_baar"></div>
+                        <div class="widget_body_coisa">❔n da pra ler por causa da <a href="">qualidade</a></div>
+                        <div class="widget_body_baar"></div>
+                    </div>
+                </div>
+            </aside>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="container FlexColunm">
+            <div class="footer_menu">
+
+                <div class="fm_1">
+                    <a href="">
+                    <div class="fm_10">Health Insurance</div>
+                    <div class="fm_20">
+                        <p>Here in medicenter we have individual</p>
+                    </a>
+                    </div>
+                </div>
+                <div class="fm_2">
+                    <a href="">
+                    <div class="fm_10">Health Insurance</div>
+                    <div class="fm_20">
+                        <p>Here in medicenter we have individual</p>
+                    </a>
+                    </div>
+                </div>
+                <div class="fm_3">
+                    <a href="">
+                    <div class="fm_10">Health Insurance</div>
+                    <div class="fm_20">
+                        <p>Here in medicenter we have individual</p>
+                    </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer_area">
+                <div class="fm_area">
+                    <div class="widget">
+                        <div class="widget_title">
+                            <div class="widget_title_text"><strong>Medicenter clinic</strong></div>
+                            <div class="widget_title_baar"></div>
+                            
+                            
+                            <div class="fm_area_1">
+                                <div class="fm_area_1_text">dolor sit, amet consectetur adipisicing elit numquam!</div>
+
+
+                                <br>
+
+                                <div class="nome">Medicenter Clinic</div>
+
+
+                                <div class="nome"> 33 Farlane Street <div class="numero">+123 456 789 </div>
+                                </div>
+
+
+                                <div class="nome">Keilor East <div class="numero">+123 456 789</div>
+                                </div>
+
+
+
+                                <div class="nome">VIC 3033, Australia <div class="mail">medicenter@mail.com</div>
+                                </div>
+                            
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+                <div class="fm_area">
+                    <div class="widget">
+                        <div class="widget_title">
+                            <div class="widget_title_text"><strong>larest posts</strong></div>
+                            <div class="widget_title_baar"></div>
+                            
+                            <div class="fm_area_2">
+                                <div class="fm_area_2_text">
+                                    ➡️ Lorem ipsum dolor sit, amet consectetur
+                                    numquam! <br> <strong>6 years ago</strong>
+                                    <br>
+                                </div>
+                                <div class="fm_area_2_text">
+                                    ➡️ Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fugiat repre <br>
+                                    <strong>6 years ago</strong>
+                                    <br>
+                                </div>
+                                <div class="fm_area_2_text">
+                                    ➡️ Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur optio hic,
+                                    <br> <strong>6 years ago</strong>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+                <div class="fm_area">
+                    <div class="widget">
+                        <div class="widget_title">
+                            <div class="widget_title_text"><strong>latest twits</strong></div>
+                            <div class="widget_title_baar"></div>
+
+                            <div class="fm_area_3">
+                            
+                                <div class="fm_area_2_text">
+                                    ➡️ <div class="fernando">Lorem ipsum dolor sitrecusandae neque voluptates necessitatibus aquos</div> <div class="fodase">maiores consectetam reiciendis labore tenetur!</div>
+                                    numquam! <br> <br><strong>4 years ago</strong>
+                                    <br>
+                                </div>
+                                <div class="fm_area_2_text">
+                                    ➡️ <div class="fernando">Lorem, ipsum dolor sit amet consecc voluptatem tenetur vel aspernatur soniti ill </div><div class="fodase">maiores nicolle gostosa consectetam reiciendis labore tenetur!</div>
+                                    <br> <strong>6 years ago</strong>
+                                </div>
+                                <div class="fm_area_2_text">
+                                    ➡️ <div class="fernando">Lorem ipsum dolor sit amet consectetur adipisicing elabo, provident officiallitia sapiente boriosam eu amo muito minha namorada lalala molestiae?</div><div class="fodase">maiores consectetam reiciendis labore tenetur!</div>
+                                    <br> <strong>7 years ago</strong>
+                                </div>
+                           
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                
+                
+                
+            </div>
+            <div class="footer_direitos">Todos os direitos dessa pagina e do sapojoga</div>
+    </footer>
+
+
+
+
+
+</body>
+
+</html>
